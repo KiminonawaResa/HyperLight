@@ -1,0 +1,83 @@
+name: Bug 反馈 / Bug Report
+description: 功能异常、崩溃、显示问题 / Bugs, crashes, visual issues
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: checkboxes
+    id: duplicate-check
+    attributes:
+      label: 确认 / Confirm
+      options:
+        - label: 我已搜索现有 Issues，确认无重复 / I have searched existing issues and confirmed no duplicates
+          required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: HyperLight 版本 / HyperLight version
+      placeholder: 1.2.5(API-102)
+    validations:
+      required: true
+
+  - type: input
+    id: os
+    attributes:
+      label: 系统版本 / System version
+      placeholder: HyperOS 4.0.1.0 / Android 16
+    validations:
+      required: true
+
+  - type: input
+    id: device
+    attributes:
+      label: 设备型号 / Device model
+      placeholder: Xiaomi 15 Pro (23116PN5BC)
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤 / Steps to reproduce
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+
+  - type: upload
+    id: media
+    attributes:
+      label: 问题截图或视频 / Screenshot or video
+      description: 动效、闪烁问题请用视频 / Use a video for animation or flicker issues
+    validations:
+      required: true
+      accept: ".png,.jpg,.jpeg,.gif,.webp,.mp4,.mov,.webm"
+
+  - type: upload
+    id: backup
+    attributes:
+      label: HyperLight 备份文件 / HyperLight backup
+      description: 设置 > 备份与恢复 > 导出（HyperLight_backup_*.json）/ Settings > Backup > Export
+    validations:
+      required: true
+      accept: ".json"
+
+  - type: upload
+    id: lsposed-log
+    attributes:
+      label: LSPosed 日志 / LSPosed log
+      description: 上传 .txt 或 .zip（文件夹请先压缩）。系统桌面问题请先在 HyperLight 设置中打开「Rust Runtime Hook 日志输出」/ Upload .txt or .zip, zip folders first. For launcher issues, enable "Rust Runtime Hook Logging" in HyperLight settings first.
+    validations:
+      required: true
+      accept: ".txt,.zip"
+
+  - type: upload
+    id: apk
+    attributes:
+      label: 系统界面或组件 APK（可选，建议提供）/ SystemUI or component APK (optional, recommended)
+      description: 可选，建议提供；文件夹请先压缩为 .zip / Optional, recommended; zip folders first
+    validations:
+      required: false
+      accept: ".zip"
