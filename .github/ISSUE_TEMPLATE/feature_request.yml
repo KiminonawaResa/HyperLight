@@ -1,0 +1,28 @@
+name: 需求提案 / Feature Request
+description: 新功能或体验改进建议 / New feature or improvement ideas
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: checkboxes
+    id: duplicate-check
+    attributes:
+      label: 确认 / Confirm
+      options:
+        - label: 我已搜索现有 Issues，确认无重复 / I have searched existing issues and confirmed no duplicates
+          required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 需求详细描述 / Detailed description
+      description: 场景、期望效果、交互方式 / Use case, expected result, interaction
+    validations:
+      required: true
+
+  - type: upload
+    id: example
+    attributes:
+      label: 实现例子（截图或视频，可选）/ Reference (screenshot or video, optional)
+    validations:
+      required: false
+      accept: ".png,.jpg,.jpeg,.gif,.webp,.mp4,.mov,.webm"
