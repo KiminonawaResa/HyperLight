@@ -121,18 +121,16 @@ HyperLight is a **highly customizable soft-glass module for HyperOS** that also 
 3. Install the [HyperLight APK](https://github.com/KiminonawaResa/HyperLight/releases/latest)
 4. Enable the module in LSPosed. The module declares a static scope, so it applies to the processes below automatically; if your framework build still asks for manual selection, tick all of them:
 
-   | Package | Component |
-   | :--- | :--- |
-   | `com.miui.home` | Launcher (native injection) |
-   | `com.android.systemui` | Notification shade / notification center / lockscreen / gesture line |
-   | `miui.systemui.plugin` | Control center |
-   | `com.miui.aod` | AOD / lockscreen edit |
-   | `com.miui.miwallpaper` | Wallpaper |
-   | `com.miui.personalassistant` | Personal Assistant |
-   | `com.miui.securitycenter` | Security Center sidebar |
-   | `com.android.settings` | System settings entry |
-   | `com.xiaomi.subscreencenter` | Sub-screen |
-   | `system` | System framework (wallpaper zoom strength) |
+   - `com.miui.home` — Launcher (native injection)
+   - `com.android.systemui` — Notification shade / notification center / lockscreen / gesture line
+   - `miui.systemui.plugin` — Control center
+   - `com.miui.aod` — AOD / lockscreen edit
+   - `com.miui.miwallpaper` — Wallpaper
+   - `com.miui.personalassistant` — Personal Assistant
+   - `com.miui.securitycenter` — Security Center sidebar
+   - `com.android.settings` — System settings entry
+   - `com.xiaomi.subscreencenter` — Sub-screen
+   - `system` — System framework (wallpaper zoom strength)
 
 5. Reboot the device or the relevant apps (a full reboot is recommended after the first activation; afterwards restarting the affected scope is enough — wait 3–5 seconds after installing so LSPosed refreshes its APK path cache)
 6. Open HyperLight, follow the onboarding for environment checks, then enable soft glass / liquid glass as desired
@@ -165,3 +163,16 @@ For educational and personal use only.
 | Contributor | CypressFjord | HyperOS Runtime Hook capability |
 
 - Telegram group: [HyperLight](https://t.me/+8M40i3aiAEc0ZTg1)
+
+## Star History
+
+<p align="center">
+  <a href="https://www.star-history.com/?repos=KiminonawaResa%2FHyperLight&amp;type=date&amp;legend=top-left">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=KiminonawaResa/HyperLight&amp;type=date&amp;theme=dark&amp;legend=top-left" />
+      <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=KiminonawaResa/HyperLight&amp;type=date&amp;legend=top-left" />
+      <img alt="HyperLight GitHub star history" src="https://api.star-history.com/chart?repos=KiminonawaResa/HyperLight&amp;type=date&amp;legend=top-left" />
+    </picture>
+  </a>
+</p>
+

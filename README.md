@@ -122,18 +122,16 @@ HyperLight 是一个可高度自定义 **HyperOS 柔光玻璃**、且集成众�
 3. 安装 [HyperLight APK](https://github.com/KiminonawaResa/HyperLight/releases/latest)
 4. 在 LSPosed 中启用模块（本模块使用静态作用域，启用后会自动作用于下列进程；若框架要求手动勾选，请全部勾选）：
 
-   | 包名 | 组件 |
-   | :--- | :--- |
-   | `com.miui.home` | 系统桌面（原生注入） |
-   | `com.android.systemui` | 通知 / 通知中心 / 锁屏 / 手势线 |
-   | `miui.systemui.plugin` | 控制中心 |
-   | `com.miui.aod` | 息屏与锁屏编辑 |
-   | `com.miui.miwallpaper` | 壁纸 |
-   | `com.miui.personalassistant` | 智能助理（负一屏） |
-   | `com.miui.securitycenter` | 安全中心侧边栏 |
-   | `com.android.settings` | 系统设置入口 |
-   | `com.xiaomi.subscreencenter` | 背屏 |
-   | `system` | 系统框架（壁纸缩放幅度） |
+   - `com.miui.home` — 系统桌面（原生注入）
+   - `com.android.systemui` — 通知 / 通知中心 / 锁屏 / 手势线
+   - `miui.systemui.plugin` — 控制中心
+   - `com.miui.aod` — 息屏与锁屏编辑
+   - `com.miui.miwallpaper` — 壁纸
+   - `com.miui.personalassistant` — 智能助理（负一屏）
+   - `com.miui.securitycenter` — 安全中心侧边栏
+   - `com.android.settings` — 系统设置入口
+   - `com.xiaomi.subscreencenter` — 背屏
+   - `system` — 系统框架（壁纸缩放幅度）
 
 5. 重启设备或相关应用（首次启用建议整机重启，之后改配置只需重启对应作用域；安装后等待 3–5 秒再重启，让 LSPosed 刷新 APK 路径缓存）
 6. 打开 HyperLight，按引导完成环境检测，并按需启用柔光玻璃 / 液态玻璃并调参
@@ -166,3 +164,16 @@ HyperLight 是一个可高度自定义 **HyperOS 柔光玻璃**、且集成众�
 | 项目贡献者 | CypressFjord | 提供 HyperOS Runtime Hook 能力 |
 
 - Telegram 群组：[HyperLight](https://t.me/+8M40i3aiAEc0ZTg1)
+
+## Star History
+
+<p align="center">
+  <a href="https://www.star-history.com/?repos=KiminonawaResa%2FHyperLight&amp;type=date&amp;legend=top-left">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=KiminonawaResa/HyperLight&amp;type=date&amp;theme=dark&amp;legend=top-left" />
+      <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=KiminonawaResa/HyperLight&amp;type=date&amp;legend=top-left" />
+      <img alt="HyperLight GitHub star history" src="https://api.star-history.com/chart?repos=KiminonawaResa/HyperLight&amp;type=date&amp;legend=top-left" />
+    </picture>
+  </a>
+</p>
+
